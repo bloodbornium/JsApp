@@ -1,0 +1,42 @@
+body {
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+.mainDiv {
+    background-color: blueviolet;
+    padding: 20px;
+}
+.mapFile {
+    background-color: blueviolet;
+    padding: 20px;
+    margin: 20px;
+}
+ul li a {
+    color: inherit;      
+    text-decoration: none; 
+}
+.menu {
+  display: flex;
+  background-color: blueviolet;
+  justify-content: center; /* wyśrodkowanie */
+  list-style: none;        /* usuwa kropki */
+  padding: 20px;
+  margin: 20px;
+}
+.menu li {
+    float: left;
+    background-color: rgb(53, 0, 53);
+    padding: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.mapNode {
+    margin: 10px;
+    background-color: rgb(5, 29, 73);
+    padding: 10px;
+    border-style: solid;
+    
+}

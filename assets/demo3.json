@@ -1,0 +1,27 @@
+{
+  "title": "Losowe lokacje których i tak nie zgadniesz",
+  "cover_img": "https://i.ytimg.com/vi/LXgbDdCfL10/hqdefault.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgBzgWAAtAFigIMCAAQARhcIEkoZTAP&rs=AOn4CLCTNaJAKJLvFaCo9XtguEJoAxJswg",
+  "description": "Opis jest i tak niepotrzebny",
+  "points": [
+    {
+      "img_link": "https://example.com/img/point1.jpg",
+      "coords": [52.2297, 21.0122]
+    },
+    {
+      "img_link": "https://example.com/img/point2.jpg",
+      "coords": [50.0647, 19.9450]
+    },
+    {
+      "img_link": "https://example.com/img/point3.jpg",
+      "coords": [51.1079, 17.0385]
+    },
+    {
+      "img_link": "https://example.com/img/point4.jpg",
+      "coords": [54.3520, 18.6466]
+    },
+    {
+      "img_link": "https://example.com/img/point5.jpg",
+      "coords": [53.4285, 14.5528]
+    }
+  ]
+}
